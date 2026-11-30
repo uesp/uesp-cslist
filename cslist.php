@@ -116,7 +116,7 @@ function process_get() {
 	
 	$game = NULL;
 	if (isset($_GET['game']))
-		$game = strtolower(substr($_GET['game'],0,4));
+		$game = strtolower(substr($_GET['game'],0,6));
 	if (!isset($game) || !isset($gamenames[$game]))
 		$game = 'ob';
 	$_GET['game'] = $game;
