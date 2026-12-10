@@ -15,7 +15,7 @@ class OBRMFRRead extends CSRead {
 	                           "AltarDeluxe_RMFR.esp",
 	                           "AltarESPMain_RMFR.esp",
 	                           "AltarGymNavigation_RMFR.esp",
-	                           "DLCShiveringIsles_RMFR.esp",
+	                          // "DLCShiveringIsles_RMFR.esp",
 			
 	);
 	// NB DLCShiveringIsles.esp does not officially have any FormID items
@@ -32,7 +32,7 @@ class OBRMFRRead extends CSRead {
 	                                 "AltarDeluxe.esp",
 	                                 "AltarESPMain.esp",
 	                                 "AltarGymNavigation.esp",
-	                                 "DLCShiveringIsles.esp",
+	                                 //"DLCShiveringIsles.esp",
 	);
 	protected $_filenamespace = array("Oblivion",
 	                                  "Oblivion",
@@ -47,7 +47,7 @@ class OBRMFRRead extends CSRead {
 	                                  "Oblivion",
 	                                  "Oblivion",
 	                                  "Oblivion",
-	                                  "Oblivion",
+	                                  //"Oblivion",
 	);
 	protected $_filemodname = array("",
 	                                "Dunbarrow Cove",
@@ -62,9 +62,9 @@ class OBRMFRRead extends CSRead {
 	                                "Remastered Altars",
 	                                "Remastered Altars",
 	                                "Remastered Altars",
-	                                "Shivering Isles",
+	                                //"Shivering Isles",
 	);
-	protected $_filemodabbrev = array('OB', 'DC', 'DH', 'FS', 'HA', 'KN', 'MR', 'OR', 'ST', 'BH', 'OB', 'OB', 'OB', 'SI');
+	protected $_filemodabbrev = array('OB', 'DC', 'DH', 'FS', 'HA', 'KN', 'MR', 'OR', 'ST', 'BH', 'OB', 'OB', 'OB', /*'SI'*/);
 	
 	
 	protected function getClassId()

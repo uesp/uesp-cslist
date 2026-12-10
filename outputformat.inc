@@ -649,6 +649,7 @@ class OutputFormat {
 		if (!isset($value))
 			return $value;
 		$text = '';
+		$value = intval($value);
 		if ($value&0x01) {
 			$text .= 'FormID has not been modified.';
 		}
@@ -671,6 +672,7 @@ class OutputFormat {
 				while ($row = $list->row_query($res)) {
 					$others[] = $row;
 				}
+				$count = count($others);
 			}
 		}
 		if (!empty($others)) {
@@ -682,6 +684,7 @@ class OutputFormat {
 		return $text;
 	}
 
+		//This is a duplicate function overwritten below
 	function format_mod_status_others($others, $item, $list) {
 		$text = "\n";
 		foreach ($others as $row) {

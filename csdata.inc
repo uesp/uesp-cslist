@@ -90,7 +90,7 @@ class CSData {
 	
 	protected function generateClassId()
 	{
-		//print("generateClassId() = " . get_class($this) . "\n");
+		print("generateClassId() = " . get_class($this) . "\n");
 		return substr(get_class($this),0,2);
 	}
 	
@@ -194,7 +194,7 @@ class CSData {
 		$this->do_query('DROP DATABASE IF EXISTS '.$dbname);
 		$this->do_query('CREATE DATABASE '.$dbname.' DEFAULT CHARACTER SET utf8 COLLATE utf8_unicode_ci');
 		
-		//print("Created database $dbname!\n");
+		print("Created database $dbname!\n");
 		//exit(-1);
 		
 		// Clear out any data that may have come from the dropped DB
@@ -236,8 +236,13 @@ class CSData {
 		$dbname = 'CSData_'.$this->_classid."Data";
 		$dbok = $gConnection->select_db($dbname);
 		
-		//print("Set database $dbname!\n");
-		//exit(-1);
+		error_log("Set database $dbname : $dbok : {$gConnection->error}}!\n");
+		
+		if (!$dbok) 
+		{
+			print("Error: Failed to set database to $dbname!\n");
+			exit(1);
+		}
 		
 		return $dbok;
 	}
