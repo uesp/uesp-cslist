@@ -236,10 +236,9 @@ class CSData {
 		$dbname = 'CSData_'.$this->_classid."Data";
 		$dbok = $gConnection->select_db($dbname);
 		
-		error_log("Set database $dbname : $dbok : {$gConnection->error}}!\n");
-		
-		if (!$dbok) 
+		if (!$dbok)
 		{
+			error_log("Error: Set database $dbname failed! : {$gConnection->error}}!\n");
 			print("Error: Failed to set database to $dbname!\n");
 			exit(1);
 		}
