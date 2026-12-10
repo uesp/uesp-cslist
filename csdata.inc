@@ -553,7 +553,7 @@ class CSData {
 			if (!array_key_exists('nuse', $this->_datastats) || !array_key_exists($ordid, $this->_datastats['nuse']))
 				print " nuse not set either";
 			else
-				print " nuse=".$this->_datastats['nuse'][$ordid]." dtime=".time()-$this->_datastats['time'][$ordid];
+				print " nuse=".$this->_datastats['nuse'][$ordid]." dtime=". (time()-$this->_datastats['time'][$ordid]);
 			print "\n";
 			exit;
 		}
